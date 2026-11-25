@@ -1,2 +1,5 @@
 # astar-romenia
-Busca A de. Arad a Bucareste-IA I Fatec*
+Busca A de. Arad a Bucareste (Russell & Norvig, cap. 3),
+feita em 6 fases na disciplina Engenharia de Software.
+
+Aluno(a): Gustavo Borghi Gonçalves
