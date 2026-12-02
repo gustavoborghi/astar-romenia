@@ -35,6 +35,7 @@ explorados = set()
 for rodada in [1,2,3]:
     fronteira.sort(key=lambda no: no[0])  # ordenar por f
     no = fronteira.pop(0)  # retirar o primeiro nó
+
     cidade = no[2]
     explorados.add(cidade)
     print(f'Rodada {rodada}: expandido {cidade} (f={no[0]}, g={no[1]})')
